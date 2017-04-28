@@ -1,3 +1,3 @@
 The following binaries are used by tessel-av:
 
-- [arecord](arecord.md)
+- [arecord](https://github.com/tessel/tessel-av/wiki/arecord)
